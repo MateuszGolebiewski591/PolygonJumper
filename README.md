@@ -1,6 +1,6 @@
 <div align="center">
 
-![Polygon Jumper](docs/postershot.png)
+![Polygon Jumper](docs/Postershot.png)
 
 # Polygon Jumper
 
